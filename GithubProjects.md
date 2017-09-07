@@ -1,3 +1,3 @@
 # Projects
 
-* XMPP: [[https://github.com/troglodyne/iContact-cPanel-Plugins]]
+* [XMPP (troglodyne)](https://github.com/troglodyne/iContact-cPanel-Plugins)
